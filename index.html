@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="e3dam — Software Engineer, Embedded Systems Designer & 3D Artist. Building from the kernel up.">
+    <meta name="keywords" content="e3dam, Omar Ehab, Software Engineer, Flutter, Embedded Systems, Blender, 3D Modeling, Linux, Portfolio">
+    <meta name="author" content="Omar Ehab (e3dam)">
+    <title>e3dam | Software · Hardware · Design</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════ NAV ═══════════════════════════════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">[</span>e3dam<span class="logo-bracket">]</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hub" class="nav-link">The Hub</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#workbench" class="nav-link">Workbench</a></li>
+                <li><a href="#terminal" class="nav-link">Terminal</a></li>
+                <li><a href="#contact" class="nav-link nav-link--cta">Connect</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════ HERO ═══════════════════════════════════════════ -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-scanline"></div>
+        <div class="hero-content">
+            <p class="hero-tag">&gt; initializing portfolio...</p>
+            <h1 class="hero-title">
+                <span class="hero-name">Omar Ehab</span>
+                <span class="hero-alias">
+                    <span class="alias-at">@</span>e3dam
+                </span>
+            </h1>
+            <div class="hero-typing-wrapper">
+                <span class="hero-typing" id="heroTyping"></span>
+                <span class="typing-cursor">█</span>
+            </div>
+            <p class="hero-subtitle">Software · Hardware · Design</p>
+            <div class="hero-cta-group">
+                <a href="#workbench" class="btn btn--primary">View Projects</a>
+                <a href="#contact" class="btn btn--outline">Get In Touch</a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span>scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ THE HUB ═══════════════════════════════════════ -->
+    <section class="hub section" id="hub">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;section id="hub"&gt;</span>
+                <h2 class="section-title">The Hub</h2>
+                <p class="section-subtitle">My Technical Trifecta — three disciplines, one unified workflow.</p>
+            </div>
+            <div class="trifecta-grid">
+                <div class="trifecta-card reveal" data-accent="green">
+                    <div class="trifecta-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                            <line x1="12" y1="18" x2="12" y2="18.01"/>
+                        </svg>
+                    </div>
+                    <h3 class="trifecta-title">Mobile Development</h3>
+                    <p class="trifecta-desc">Flutter/Dart applications built with Clean Architecture, BLoC/Cubit state management, and pixel-perfect UI.</p>
+                    <div class="trifecta-tags">
+                        <span>Flutter</span><span>Dart</span><span>Clean Arch</span>
+                    </div>
+                </div>
+                <div class="trifecta-card reveal" data-accent="purple">
+                    <div class="trifecta-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                            <polyline points="7 2 12 7 17 2"/>
+                            <line x1="9" y1="12" x2="9" y2="16"/>
+                            <line x1="15" y1="12" x2="15" y2="16"/>
+                            <line x1="12" y1="12" x2="12" y2="16"/>
+                        </svg>
+                    </div>
+                    <h3 class="trifecta-title">Embedded Systems</h3>
+                    <p class="trifecta-desc">Low-level hardware design with ATmega32, digital logic circuits using 74xx ICs, comparators, and alarm systems.</p>
+                    <div class="trifecta-tags">
+                        <span>ATmega32</span><span>74xx Logic</span><span>C++</span>
+                    </div>
+                </div>
+                <div class="trifecta-card reveal" data-accent="red">
+                    <div class="trifecta-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                            <polyline points="2 17 12 22 22 17"/>
+                            <polyline points="2 12 12 17 22 12"/>
+                        </svg>
+                    </div>
+                    <h3 class="trifecta-title">3D Modeling</h3>
+                    <p class="trifecta-desc">Geometric precision and creative visualization in Blender — environments, objects, and interfaces for digital experiences.</p>
+                    <div class="trifecta-tags">
+                        <span>Blender</span><span>3D Viz</span><span>Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ ABOUT ═══════════════════════════════════════ -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;section id="about"&gt;</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p class="about-bio">
+                        I am a <strong>Software Engineer</strong> and technical creator who builds from the kernel up. 
+                        Based on a <strong>Fedora Linux</strong> workflow, I bridge the gap between high-level 
+                        <strong>Flutter mobile apps</strong>, low-level <strong>Embedded Systems</strong>, and the 
+                        visual world of <strong>3D Modeling</strong>.
+                    </p>
+                    <p class="about-bio">
+                        My approach is defined by the precision of a <strong>Linux power user</strong> and the creative 
+                        problem-solving of a <strong>3D artist</strong>. Whether I am optimizing a Dart Cubit, wiring a 
+                        logic-gate clock, or modeling in Blender, I build for <em>performance</em> and <em>aesthetic clarity</em>.
+                    </p>
+                </div>
+                <div class="about-stats reveal">
+                    <div class="stat-card">
+                        <span class="stat-value">3+</span>
+                        <span class="stat-label">Domains</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-value">Fedora</span>
+                        <span class="stat-label">Daily Driver</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-value">CLI</span>
+                        <span class="stat-label">First Approach</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ SKILLS ═══════════════════════════════════════ -->
+    <section class="skills section" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;section id="skills"&gt;</span>
+                <h2 class="section-title">Technical Edge</h2>
+                <p class="section-subtitle">Tools and technologies across the full stack — software to silicon.</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category reveal">
+                    <div class="skill-category-header">
+                        <div class="skill-icon skill-icon--os">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                        </div>
+                        <h3>Operating Systems</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-badge" data-level="advanced">Fedora Linux</span>
+                        <span class="skill-badge">Advanced CLI</span>
+                        <span class="skill-badge">Bash/Shell</span>
+                        <span class="skill-badge">System Admin</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <div class="skill-category-header">
+                        <div class="skill-icon skill-icon--dev">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        </div>
+                        <h3>Development</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-badge" data-level="advanced">Flutter / Dart</span>
+                        <span class="skill-badge">Clean Architecture</span>
+                        <span class="skill-badge">C++</span>
+                        <span class="skill-badge">Java</span>
+                        <span class="skill-badge">MySQL</span>
+                        <span class="skill-badge">HTML/CSS/JS</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <div class="skill-category-header">
+                        <div class="skill-icon skill-icon--hw">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+                        </div>
+                        <h3>Hardware & Logic</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-badge">ATmega32</span>
+                        <span class="skill-badge">Digital Circuit Design</span>
+                        <span class="skill-badge">74xx Series ICs</span>
+                        <span class="skill-badge">Logic Comparators</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <div class="skill-category-header">
+                        <div class="skill-icon skill-icon--art">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                        </div>
+                        <h3>Creative Tech</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-badge" data-level="advanced">Blender</span>
+                        <span class="skill-badge">3D Modeling</span>
+                        <span class="skill-badge">Visualization</span>
+                        <span class="skill-badge">Geometric Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ WORKBENCH ═══════════════════════════════════════ -->
+    <section class="workbench section" id="workbench">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;section id="workbench"&gt;</span>
+                <h2 class="section-title">The Workbench</h2>
+                <p class="section-subtitle">Featured projects — from code to circuits to creative.</p>
+            </div>
+            <div class="projects-grid">
+
+                <!-- Project 1: Tasky App -->
+                <div class="project-card reveal" data-category="mobile">
+                    <div class="project-card-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12" y2="18.01"/></svg>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/lostdeveloper65/Tasky-App" target="_blank" rel="noopener" class="project-link" aria-label="GitHub">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Tasky App</h3>
+                    <p class="project-desc">A Flutter-based task management application built with Clean Architecture principles and modern state management using BLoC/Cubit.</p>
+                    <div class="project-tech">
+                        <span>Flutter</span><span>Dart</span><span>BLoC</span><span>Clean Arch</span>
+                    </div>
+                    <div class="project-meta">
+                        <span class="project-lang"><span class="lang-dot" style="background:#00B4AB"></span>Dart</span>
+                    </div>
+                </div>
+
+                <!-- Project 2: MyPortfolio-v1 -->
+                <div class="project-card reveal" data-category="web">
+                    <div class="project-card-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/lostdeveloper65/MyPortfolio-v1" target="_blank" rel="noopener" class="project-link" aria-label="GitHub">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Portfolio v1</h3>
+                    <p class="project-desc">My first developer portfolio website — a clean, responsive site built from scratch with vanilla HTML, CSS, and JavaScript.</p>
+                    <div class="project-tech">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    </div>
+                    <div class="project-meta">
+                        <span class="project-lang"><span class="lang-dot" style="background:#E34C26"></span>HTML</span>
+                    </div>
+                </div>
+
+                <!-- Project 3: Logic Gate Clock -->
+                <div class="project-card reveal" data-category="hardware">
+                    <div class="project-card-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Logic Gate Digital Clock</h3>
+                    <p class="project-desc">A hardware-level digital clock built with cascaded comparators, 74xx series ICs, and integrated alarm systems — pure digital logic, no microcontroller.</p>
+                    <div class="project-tech">
+                        <span>74xx ICs</span><span>Comparators</span><span>Logic Design</span><span>Alarm System</span>
+                    </div>
+                    <div class="project-meta">
+                        <span class="project-lang"><span class="lang-dot" style="background:#7b61ff"></span>Hardware</span>
+                    </div>
+                </div>
+
+                <!-- Project 4: 3D / Blender -->
+                <div class="project-card reveal" data-category="creative">
+                    <div class="project-card-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                        </div>
+                    </div>
+                    <h3 class="project-title">3D Assets & Environments</h3>
+                    <p class="project-desc">Conceptual 3D environments and precision-modeled objects in Blender — geometric design workflow for supplementing digital interfaces and visual projects.</p>
+                    <div class="project-tech">
+                        <span>Blender</span><span>3D Modeling</span><span>Visualization</span>
+                    </div>
+                    <div class="project-meta">
+                        <span class="project-lang"><span class="lang-dot" style="background:#ff3e6c"></span>Creative</span>
+                    </div>
+                </div>
+
+                <!-- Project 5: Systems Management -->
+                <div class="project-card reveal" data-category="systems">
+                    <div class="project-card-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Linux Systems Management</h3>
+                    <p class="project-desc">Setting up and managing local MySQL databases, Fedora server configurations, shell scripting automation, and full-stack development environments on Linux.</p>
+                    <div class="project-tech">
+                        <span>MySQL</span><span>Fedora</span><span>Bash</span><span>Systemd</span>
+                    </div>
+                    <div class="project-meta">
+                        <span class="project-lang"><span class="lang-dot" style="background:#00ff9c"></span>Linux</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ TERMINAL ═══════════════════════════════════════ -->
+    <section class="terminal-section section" id="terminal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;section id="terminal"&gt;</span>
+                <h2 class="section-title">The Terminal</h2>
+                <p class="section-subtitle">Where I live — Fedora, CLI, and the art of the command line.</p>
+            </div>
+            <div class="terminal-window reveal">
+                <div class="terminal-titlebar">
+                    <div class="terminal-dots">
+                        <span class="dot dot--red"></span>
+                        <span class="dot dot--yellow"></span>
+                        <span class="dot dot--green"></span>
+                    </div>
+                    <span class="terminal-title">e3dam@fedora:~</span>
+                </div>
+                <div class="terminal-body" id="terminalBody">
+                    <div class="terminal-line" data-delay="0">
+                        <span class="prompt">e3dam@fedora</span><span class="prompt-sep">:</span><span class="prompt-dir">~</span><span class="prompt-symbol">$</span>
+                        <span class="cmd">neofetch --ascii_distro fedora</span>
+                    </div>
+                    <div class="terminal-line terminal-output" data-delay="400">
+                        <pre class="neofetch-output">
+  ╭─── System Info ─────────────────╮
+  │ OS      : Fedora Linux          │
+  │ Shell   : Bash 5.x              │
+  │ Editor  : vim / VS Code         │
+  │ WM      : GNOME / i3            │
+  │ Term    : kitty / gnome-terminal│
+  ╰─────────────────────────────────╯</pre>
+                    </div>
+                    <div class="terminal-line" data-delay="1200">
+                        <span class="prompt">e3dam@fedora</span><span class="prompt-sep">:</span><span class="prompt-dir">~</span><span class="prompt-symbol">$</span>
+                        <span class="cmd">dnf list installed | grep -E "flutter|dart|gcc|blender|mysql" | head -6</span>
+                    </div>
+                    <div class="terminal-line terminal-output" data-delay="1800">
+                        <span class="output">flutter-sdk.x86_64      3.27.0       @flutter-repo</span>
+                    </div>
+                    <div class="terminal-line terminal-output" data-delay="2000">
+                        <span class="output">dart-sdk.x86_64         3.6.0        @dart-repo</span>
+                    </div>
+                    <div class="terminal-line terminal-output" data-delay="2200">
+                        <span class="output">gcc-c++.x86_64          14.2.1       @updates</span>
+                    </div>
+                    <div class="terminal-line terminal-output" data-delay="2400">
+                        <span class="output">blender.x86_64          4.3.0        @fedora</span>
+                    </div>
+                    <div class="terminal-line terminal-output" data-delay="2600">
+                        <span class="output">mysql-server.x86_64     8.4.0        @updates</span>
+                    </div>
+                    <div class="terminal-line" data-delay="3200">
+                        <span class="prompt">e3dam@fedora</span><span class="prompt-sep">:</span><span class="prompt-dir">~</span><span class="prompt-symbol">$</span>
+                        <span class="cmd">find ~/projects -name "*.dart" -o -name "*.cpp" -o -name "*.blend" | wc -l</span>
+                    </div>
+                    <div class="terminal-line terminal-output" data-delay="3800">
+                        <span class="output highlight">142</span>
+                    </div>
+                    <div class="terminal-line" data-delay="4400">
+                        <span class="prompt">e3dam@fedora</span><span class="prompt-sep">:</span><span class="prompt-dir">~</span><span class="prompt-symbol">$</span>
+                        <span class="cmd">echo "Building from the kernel up." </span>
+                    </div>
+                    <div class="terminal-line terminal-output" data-delay="5000">
+                        <span class="output highlight">Building from the kernel up.</span>
+                    </div>
+                    <div class="terminal-line" data-delay="5600">
+                        <span class="prompt">e3dam@fedora</span><span class="prompt-sep">:</span><span class="prompt-dir">~</span><span class="prompt-symbol">$</span>
+                        <span class="cmd typing-anim">█</span>
+                    </div>
+                </div>
+            </div>
+            <div class="terminal-tools reveal">
+                <h3 class="tools-title">My CLI Arsenal</h3>
+                <div class="tools-grid">
+                    <div class="tool-item">
+                        <span class="tool-name">git</span>
+                        <span class="tool-desc">Version control</span>
+                    </div>
+                    <div class="tool-item">
+                        <span class="tool-name">vim</span>
+                        <span class="tool-desc">Text editor</span>
+                    </div>
+                    <div class="tool-item">
+                        <span class="tool-name">dnf</span>
+                        <span class="tool-desc">Package manager</span>
+                    </div>
+                    <div class="tool-item">
+                        <span class="tool-name">systemctl</span>
+                        <span class="tool-desc">Service manager</span>
+                    </div>
+                    <div class="tool-item">
+                        <span class="tool-name">grep</span>
+                        <span class="tool-desc">Pattern search</span>
+                    </div>
+                    <div class="tool-item">
+                        <span class="tool-name">ssh</span>
+                        <span class="tool-desc">Remote access</span>
+                    </div>
+                    <div class="tool-item">
+                        <span class="tool-name">docker</span>
+                        <span class="tool-desc">Containerization</span>
+                    </div>
+                    <div class="tool-item">
+                        <span class="tool-name">tmux</span>
+                        <span class="tool-desc">Terminal multiplexer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ CONTACT / FOOTER ═══════════════════════════════════════ -->
+    <footer class="footer section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;section id="contact"&gt;</span>
+                <h2 class="section-title">Let's Connect</h2>
+                <p class="section-subtitle">Open to collaborations, interesting projects, and new opportunities.</p>
+            </div>
+            <div class="contact-content reveal">
+                <div class="social-links">
+                    <a href="https://github.com/lostdeveloper65" target="_blank" rel="noopener" class="social-card">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        <span class="social-name">GitHub</span>
+                        <span class="social-handle">@lostdeveloper65</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/omar-ehab-354069265/" target="_blank" rel="noopener" class="social-card">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        <span class="social-name">LinkedIn</span>
+                        <span class="social-handle">Omar Ehab</span>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copy">
+                    <span class="footer-prompt">&gt;</span> Designed & built by <strong>e3dam</strong> · 2025
+                </p>
+                <p class="footer-note">Crafted on Fedora Linux with vim, caffeine, and terminal glow.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
